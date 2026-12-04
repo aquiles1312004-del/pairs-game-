@@ -1,0 +1,5 @@
+{
+  "name": "pairs-game",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
